@@ -1,0 +1,10 @@
+prerequisites
+
+typescript
+ts-node
+
+mongoose
+jsonwebtoken
+bcryptjs
+cookie-parser
+dotenv
