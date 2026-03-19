@@ -5,6 +5,10 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# Cache
+.cache
+npm-cache/
+
 # Environment variables
 .env
 .env.local
